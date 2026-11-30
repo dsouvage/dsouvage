@@ -3,7 +3,11 @@
 </p>
 
 <p align="center">
-I work at AWS and study AI security at Cal.
+    I work at AWS and study AI security at Cal.
+</p>
 
-[Publications](https://muckrack.com/dylan-souvage/articles) · [Medium](https://dsouvage.medium.com/) · [LinkedIn](https://www.linkedin.com/in/dylan-souvage/)
+<p align="center">
+    <a href="https://muckrack.com/dylan-souvage/articles">Publications</a> ·
+    <a href="https://dsouvage.medium.com/">Medium</a> ·
+    <a href="https://www.linkedin.com/in/dylan-souvage/">LinkedIn</a>
 </p>
