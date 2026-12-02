@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-    <a href="https://muckrack.com/dylan-souvage/articles">Publications</a> ·
+    <a href="https://muckrack.com/dylan-souvage/">Publications</a> ·
     <a href="https://dsouvage.medium.com/">Medium</a> ·
     <a href="https://www.linkedin.com/in/dylan-souvage/">LinkedIn</a>
 </p>
